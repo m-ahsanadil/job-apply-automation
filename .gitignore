@@ -1,0 +1,38 @@
+# --- Python / backend ---
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Runtime data — generated at run time, never source. Also contains your
+# actual resume, personal info (name/email/phone), and scraped job data —
+# keep this out of version control even in a private repo.
+backend/data/
+backend/logs/
+backend/config/profiles/
+backend/applications/
+
+# Playwright's persistent browser profiles — hold saved LinkedIn/Indeed login
+# sessions, cookies, browsing history. Never commit these.
+backend/browser_profile/
+backend/browser_profile_linkedin/
+
+# Secrets
+backend/.env
+.env
+.env.local
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Claude Code local runtime state (not project source) ---
+.claude/

@@ -1,0 +1,4 @@
+# Test-only dependencies. Install on top of the runtime setup in README.md.
+# FastAPI's TestClient needs httpx, which is already a runtime dependency
+# in requirements.txt, so it is not repeated here.
+pytest>=8.0
